@@ -4,7 +4,7 @@ const work = [
    'Hive Helsinki · Team project',
    ['Finding alternative routes','I represented stations and tracks as a graph and used breadth-first search to find alternative routes. Sending every train along the shortest route can leave trains waiting for the same station.'],
    ['Distributing traffic','I designed a greedy allocation algorithm that weighs route length, the number of trains already assigned and shared track segments. A longer route can be a better choice when it avoids a bottleneck.'],
-   ['Comparing schedules','I simulated simultaneous movements under station and track capacity limits. We compared trains per turn against our initial version and increased throughput by over 120%.']],
+   ['Comparing schedules','I simulated simultaneous movements under station and track capacity limits. We compared trains per turn against our initial version and increased throughput by over 120%.'],'pathfinder'],
   ['Household Chores','home','Go · PostgreSQL · React · TypeScript',
    'A shared family app that lets people claim chores and earn rewards, even when two people tap at once.',
    'Personal project · Deployed application',
@@ -15,7 +15,7 @@ const work = [
    'A film catalog that saves each movie, its cast and its genres in a single transaction.',
    'Hive Helsinki · Film catalog',
    ['Separating business logic from SQL','I injected repository interfaces into the service layer. This keeps the rules for creating a movie separate from the SQLite queries that store it.'],
-   ['Preventing partial writes','A movie can have several cast members and genres. I grouped the movie and its relationships into one transaction. If a link fails to save, the database rolls back the entire change.']],
+   ['Preventing partial writes','A movie can have several cast members and genres. I grouped the movie and its relationships into one transaction. If a link fails to save, the database rolls back the entire change.'],'movies-api'],
   ['Racetracker','race','Node.js · Socket.IO',
    'Live race control that keeps flags, countdowns and lap times in sync across multiple displays.',
    'Hive Helsinki · Team project',
@@ -38,3 +38,4 @@ work.forEach(([name,art,stack,summary,context,...notes],i)=>{
   }
 })
 modal.onclick=e=>{if(e.target===modal && !modal.matches(':hover'))modal.close()}
+
