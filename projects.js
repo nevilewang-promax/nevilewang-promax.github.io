@@ -31,8 +31,8 @@ work.forEach(([name,art,stack,summary,context,...notes],i)=>{
   const repo = typeof notes.at(-1)==='string' ? notes.pop() : ''
   card.querySelector('button').onclick=()=>{
     document.querySelector('#detail').innerHTML=`<small>${context}</small><h2 id="title">${name}</h2><small>${stack}</small>
-    ${notes.map(([heading,body])=>`<h3>${heading}</h3><p>${body}</p>`).join('')}
-    ${repo?`<a href="https://github.com/nevilewang-promax/${repo}">View source on GitHub ↗</a>`:''}`
+    <div class="links"><a class="primary" target="_blank" rel="noopener noreferrer" href="https://github.com/nevilewang-promax/${repo}">View code on GitHub ↗</a></div>
+    ${notes.map(([heading,body])=>`<h3>${heading}</h3><p>${body}</p>`).join('')}`
     modal.showModal()
     modal.scrollTop=0
   }

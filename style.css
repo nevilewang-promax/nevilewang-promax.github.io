@@ -70,3 +70,14 @@ p{font-size:16px}.copy{padding:20px}h3{font-size:24px}
 }
 @media(max-width:530px){.brand{font-size:0;gap:0}nav{gap:12px}.brand b{font-size:23px}.links a{padding:0 10px}#detail{padding:56px 20px 30px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.education{display:grid;gap:24px;margin-top:24px}
+.education>div{display:grid;gap:4px}
+.education img{width:242px;max-width:100%;margin-bottom:6px}
+.education img[src="esade.png"]{width:116px}
+.education small{color:#404b60}
+dialog .links{margin-top:16px}
+dialog .links a{margin:0;height:40px;font-size:15px;padding:0 15px}
+@media(max-width:800px){.education{grid-template-columns:1fr 1fr;gap:16px}.education img{height:52px;object-fit:contain;object-position:left center}.education>div{grid-template-rows:58px auto 1fr;min-width:0}}
+@media(max-width:500px){.education{grid-template-columns:1fr}.education img{height:auto}.education>div{grid-template-rows:auto}}
+@media(min-width:801px),(max-width:500px){.education img[src="esade.png"]{margin:-16px 0 -12px -18px}}
